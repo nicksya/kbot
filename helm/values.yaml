@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: mykytakhomenko/kbot
-  tag: "v1.0.6-15dd2c0"
+  tag: "v1.0.7-cafdc3b"
   arch: arm64
   os: linux
   registry: "docker.io"

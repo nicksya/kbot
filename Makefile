@@ -1,7 +1,7 @@
 #APP = $(shell basename $(shell git remote get-url origin) .git)
 REGISTRY = docker.io
 REPO = mykytakhomenko/kbot
-VERSION = $(shell git describe --tags --abbrev=0)
+VERSION = $(shell git describe --tags --abbrev=0)-$(shell git rev-parse --short HEAD)
 TARGETOS = linux
 TARGETARCH ?= amd64
 TARGETPLATFORM = $(TARGETOS)/$(TARGETARCH)
